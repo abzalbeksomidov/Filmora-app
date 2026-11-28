@@ -433,7 +433,7 @@
     function closeDetail() { document.getElementById("detailView").classList.remove("open"); }
 
         async function watchItem(code, ep) {
-      if (!USER_ID) { tg.showAlert("Katalogni @Filmorabot_bot ichidan oching!"); return; }
+      if (!USER_ID) { window.location.href = `https://t.me/Filmorabot_bot?start=watch_${code}`; return; }
       toast("⏳ Kino yuborilmoqda...");
       const res = await fetch(`${SERVER_URL}/api/watch`, {
         method: "POST",
