@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uz.filmora.tv",
+      "sha256_cert_fingerprints": [
+        "08:76:AC:24:0D:06:97:26:F0:A0:6D:6B:98:C2:6A:CF:99:61:A6:19:C0:9B:ED:16:C1:17:C2:5B:1A:5E:A0:36"
+      ]
+    }
+  }
+]
