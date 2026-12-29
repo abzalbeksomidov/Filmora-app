@@ -462,7 +462,7 @@ const similar = ITEMS
         localStorage.setItem("filmora_user", JSON.stringify(USTATE));
         renderContinue();
                 setTimeout(() => {
-            tg.openTelegramLink(`https://t.me/Filmorabot_bot?start=watch_${code}`);
+            tg.openTelegramLink("https://t.me/Filmorabot_bot")
             setTimeout(() => {
                 tg.close();
             }, 150);
