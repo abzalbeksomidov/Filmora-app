@@ -413,7 +413,18 @@
       const isSub = (USTATE.subs || []).includes(code);
       const curEp = (USTATE.progress || {})[code] || 1;
       const nextEp = Math.min(curEp + (USTATE.progress[code] ? 1 : 0), m.ep_count || 1);
-      const similar = ITEMS.filter(x => x.code !== code && x.type === m.type).slice(0, 3);
+      const mGenres = (m.genre || '').toLowerCase().split(',').map(g => g.trim()).filter(Boolean);
+const similar = ITEMS
+  .filter(x => x.code !== code && x.type === m.type)
+  .map(x => {
+    const xGenres = (x.genre || '').toLowerCase().split(',').map(g => g.trim()).filter(Boolean);
+    const matchCount = xGenres.filter(g => mGenres.includes(g)).length;
+    return { item: x, matchCount, views: Number(x.views) || 0 };
+  })
+  .sort((a, b) => (b.matchCount - a.matchCount) || (b.views - a.views))
+  .slice(0, 6)
+  .map(x => x.item);
+      
       let epsHTML = "";
       if (m.type === "series") {
         epsHTML = `<div class="sec-head" style="padding:0 16px;"><div class="sec-title">Qismlar</div></div><div class="ep-list">`;
