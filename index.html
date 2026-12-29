@@ -321,8 +321,11 @@
     }
 
     function renderHomeGenres() {
-        document.getElementById("homeGenres").innerHTML = getGenres(ITEMS).map(g => `<button class="chip ${homeGenre === g ? 'active' : ''}" onclick="homeGenre='${g}';renderHomeGenres();renderHomeGrids();">${g}</button>`).join("");
+  document.getElementById("homeGenres").innerHTML = getGenres(ITEMS).map(g =>
+    `<button class="chip ${homeGenre === g ? 'active' : ''}" onclick="homeGenre='${g}';catGenre='${g}';renderHomeGenres();go('catalog')">${g}</button>`
+  ).join("");
     }
+      
 
     function renderContinue() {
         const sec = document.getElementById("continueSec");
