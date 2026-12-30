@@ -119,12 +119,66 @@
     .nbtn { background: none; border: none; color: var(--muted); display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; cursor: pointer; }
     .nbtn.active { color: var(--red); }
     .nbtn span:first-child { font-size: 18px; }
+    body.light { --bg: #f3f4f6; --card: #ffffff; --card2: #e5e7eb; --text: #111827; --muted: #6b7280; --border: rgba(17,24,39,0.1); }
+    body.light .topbar { background: rgba(255,255,255,0.92); }
+    body.light .bnav { background: rgba(255,255,255,0.96); }
+    body.light .det-top { background: rgba(255,255,255,0.94); }
+    body.light .search-trigger, body.light .back-btn, body.light .btn-sq, body.light .sbar input, body.light .theme-btn { color: #111827; }
+    body.light .vip-box { background: linear-gradient(135deg, #fff7ed, #fef3c7); border-color: rgba(217,119,6,0.35); }
+    body.light .vip-box p { color: #4b5563 !important; }
+    body.light .vip-box #refCount { color: #b45309 !important; background: rgba(245,158,11,0.2) !important; }
+    body.light .ref-row input { background: #fff; color: #111827; }
+    body.light .sort-sel { background: #fff; color: #111827; border: 1px solid var(--border); }
+    body.light .req-box input { background: #f9fafb; color: #111827; }
+    .top-actions { display: flex; align-items: center; gap: 8px; }
+    .theme-btn { width: 38px; height: 38px; border-radius: 50%; background: var(--card2); border: 1px solid var(--border); color: var(--text); display: flex; align-items: center; justify-content: center; font-size: 16px; cursor: pointer; }
+    .admin-pill { background: rgba(245,158,11,0.2); color: #f59e0b; border: 1px solid rgba(245,158,11,0.4); font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+    .xp-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 12px; }
+    .xp-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+    .xp-lvl { font-size: 16px; font-weight: 900; }
+    .xp-badges { display: flex; gap: 6px; font-size: 12px; font-weight: 700; }
+    .xp-pill { background: var(--card2); border: 1px solid var(--border); padding: 4px 9px; border-radius: 999px; }
+    .xp-bar { width: 100%; height: 10px; background: var(--card2); border-radius: 999px; overflow: hidden; }
+    .xp-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #e52421, #f59e0b); border-radius: 999px; transition: width 0.35s ease; }
+    .xp-sub { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 6px; }
+    .ptabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 4px; margin-bottom: 12px; }
+    .ptab { background: transparent; border: none; color: var(--muted); font-size: 13px; font-weight: 800; padding: 9px 10px; border-radius: 10px; cursor: pointer; }
+    .ptab.active { background: var(--red); color: #fff; }
+    .req-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 12px; }
+    .req-row { display: flex; gap: 8px; margin-top: 8px; }
+    .req-box input { flex: 1; background: rgba(0,0,0,0.35); border: 1px solid var(--border); border-radius: 10px; padding: 10px; color: #fff; font-size: 13px; outline: none; }
+    .req-btn { background: var(--red); color: #fff; border: none; border-radius: 10px; padding: 0 14px; font-weight: 800; font-size: 13px; cursor: pointer; white-space: nowrap; }
+    .req-btn:disabled { opacity: 0.6; }
+    .lb-head { background: linear-gradient(135deg, rgba(229,36,33,0.18), rgba(245,158,11,0.18)); border: 1px solid rgba(245,158,11,0.35); border-radius: 16px; padding: 12px 14px; margin-bottom: 12px; }
+    .lb-note { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; font-size: 12px; color: var(--muted); text-align: center; margin-bottom: 12px; }
+    .podium { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 8px; align-items: end; margin-bottom: 12px; }
+    .pod-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px 6px; text-align: center; }
+    .pod-card.p1 { border-color: #f59e0b; padding: 14px 6px; }
+    .pod-card.p2 { border-color: #9ca3af; }
+    .pod-card.p3 { border-color: #b45309; }
+    .pod-medal { font-size: 22px; line-height: 1.2; }
+    .pod-name { font-size: 12px; font-weight: 800; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .pod-xp { font-size: 12px; font-weight: 900; color: #f59e0b; margin-top: 3px; }
+    .pod-lvl { font-size: 10px; color: var(--muted); margin-top: 2px; }
+    .lb-row { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; }
+    .lb-row.me { border-color: var(--red); }
+    .lb-rk { width: 28px; font-size: 13px; font-weight: 900; color: var(--muted); text-align: center; }
+    .lb-info { flex: 1; min-width: 0; }
+    .lb-name { font-size: 13px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .lb-meta { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .lb-pts { font-size: 13px; font-weight: 900; color: #f59e0b; white-space: nowrap; }
+    .xp-rules { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; margin-top: 10px; font-size: 12px; color: var(--muted); line-height: 1.7; }
+    .xp-rules b { color: var(--text); }
   </style>
 </head>
 <body>
   <div class="topbar">
     <div class="logo"><div class="logo-icon">▶</div>FILMORA <span>PRO</span></div>
-    <button class="search-trigger" onclick="openSearch()">🔍</button>
+    <div class="top-actions">
+      <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="Mavzu">☀️</button>
+      <button class="search-trigger" onclick="openSearch()">🔍</button>
+        </div>
+    
   </div>
 
   <div class="page active" id="page-home">
@@ -180,35 +234,91 @@
     <div class="grid3" id="favGrid"></div>
   </div>
 
-  <div class="page" id="page-profile">
+   <div class="page" id="page-profile">
     <h2 style="font-size:22px;margin-bottom:12px;">Profil</h2>
     <div class="prof-card">
       <div class="avatar" id="profAva">A</div>
-      <div>
-        <div style="font-size:17px;font-weight:800;" id="profName">Foydalanuvchi</div>
+      <div style="flex:1;min-width:0;">
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <div style="font-size:17px;font-weight:800;" id="profName">Foydalanuvchi</div>
+          <span class="admin-pill" id="profAdminBadge" style="display:none;">👑 Admin</span>
+        </div>
         <div style="font-size:13px;color:var(--muted);margin-top:2px;" id="profStatus">Oddiy a’zo</div>
       </div>
     </div>
-    <div class="vip-box">
-      <div style="display:flex;justify-content:space-between;align-items:center;">
-        <b style="font-size:15px;">VIP’ni bepul oching</b>
-        <span style="background:rgba(245,158,11,0.2);color:#fbbf24;padding:3px 9px;border-radius:10px;font-size:12px;font-weight:800;" id="refCount">0/5</span>
+
+    <div class="xp-box">
+      <div class="xp-top">
+        <div class="xp-lvl">⚡ <span id="profLevel">1</span>-daraja</div>
+        <div class="xp-badges">
+          <span class="xp-pill">🔥 <span id="profStreak">0</span> kun</span>
+          <span class="xp-pill">🏆 <span id="profRank">—</span></span>
+        </div>
       </div>
-      <p style="font-size:12px;color:#d1d5db;margin-top:6px;">5 ta do‘stingizni taklif qiling — VIP kino va seriallar ochiladi.</p>
-      <div class="ref-row">
-        <input type="text" id="refInput" readonly />
-        <button class="btn-sq" style="width:40px;height:36px;font-size:14px;" onclick="copyRef()">📋</button>
+      <div class="xp-bar"><div class="xp-fill" id="profXpBar"></div></div>
+      <div class="xp-sub">
+        <span id="profXpTxt">0 / 100 XP</span>
+        <span id="profXpSub">Keyingi darajaga 100 XP</span>
       </div>
-      <button class="gold-btn" onclick="shareRef()">📤 Do‘stlarni taklif qilish</button>
     </div>
-    <div class="stat3" style="padding:0 0 14px;">
-      <div class="sbox"><b id="stMovie">0</b><span>kino</span></div>
-      <div class="sbox"><b id="stSeries">0</b><span>serial</span></div>
-      <div class="sbox"><b id="stCart">0</b><span>multfilm</span></div>
+
+    <div class="ptabs">
+      <button class="ptab active" id="ptab-info" onclick="switchProfTab('info')">👤 Profilim</button>
+      <button class="ptab" id="ptab-top" onclick="switchProfTab('top')">🏆 Top Reyting</button>
     </div>
-    <div class="sec-title" style="margin-bottom:10px;">🕒 Ko‘rish tarixi</div>
-    <div id="histList"></div>
-  </div>
+
+    <div id="pview-info">
+      <div class="vip-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <b style="font-size:15px;">VIP’ni bepul oching</b>
+          <span style="background:rgba(245,158,11,0.2);color:#fbbf24;padding:3px 9px;border-radius:10px;font-size:12px;font-weight:800;" id="refCount">0/5</span>
+        </div>
+        <p style="font-size:12px;color:#d1d5db;margin-top:6px;">5 ta do‘stingizni taklif qiling — VIP kino va seriallar ochiladi.</p>
+        <div class="ref-row">
+          <input type="text" id="refInput" readonly />
+          <button class="btn-sq" style="width:40px;height:36px;font-size:14px;" onclick="copyRef()">📋</button>
+        </div>
+        <button class="gold-btn" onclick="shareRef()">🎁 Do‘stlarni taklif qilish</button>
+      </div>
+
+      <div class="req-box">
+        <b style="font-size:14px;">🎬 Film so‘rash <span style="color:#f59e0b;font-size:12px;">(+5 XP)</span></b>
+        <p style="font-size:12px;color:var(--muted);margin-top:4px;">Topolmagan kino yoki serialingizni yozing — adminga yuboriladi. Kuniga 3 tagacha so‘rovga +5 XP beriladi.</p>
+        <div class="req-row">
+          <input type="text" id="reqTitle" placeholder="Masalan: Interstellar" maxlength="150" />
+          <button class="req-btn" id="reqBtn" onclick="submitMovieReq()">So‘rash</button>
+        </div>
+      </div>
+
+      <div class="stat3" style="padding:0 14px;">
+        <div class="sbox"><b id="stMovie">0</b><span>kino</span></div>
+        <div class="sbox"><b id="stSeries">0</b><span>serial</span></div>
+        <div class="sbox"><b id="stCart">0</b><span>multfilm</span></div>
+      </div>
+
+      <div class="sec-title" style="margin-bottom:10px;">🕒 Ko‘rish tarixi</div>
+      <div id="histList"></div>
+    </div>
+
+    <div id="pview-top" style="display:none;">
+      <div class="lb-head">
+        <b style="font-size:15px;">🏆 Haftalik Top-3 musobaqa</b>
+        <div style="font-size:12px;color:var(--muted);margin-top:4px;">Faollik bo‘yicha eng yuqori ball yig‘gan Top-3 foydalanuvchi g‘olib bo‘ladi.</div>
+      </div>
+      <div id="lbMyNote"></div>
+      <div class="podium" id="lbPodium"></div>
+      <div id="lbList"></div>
+      <div class="xp-rules">
+        <b style="display:block;margin-bottom:4px;">⚡ Ball (XP) qanday yig‘iladi?</b>
+        • Kunlik kirish: <b>+5 XP</b> (streak oshadi)<br/>
+        • Kino / qism ko‘rish: <b>+2 XP</b><br/>
+        • Filmga baho berish: <b>+3 XP</b><br/>
+        • Film so‘rash: <b>+5 XP</b> (kuniga 3 tagacha)<br/>
+        • Do‘st taklif qilish: <b>+20 XP</b><br/>
+        • Har <b>100 XP</b> = +1 daraja
+      </div>
+    </div>
+    </div>
 
   <div class="detail-overlay" id="detailView"></div>
 
@@ -516,6 +626,160 @@ const similar = ITEMS
       if (tab === "catalog" && sortPreset) { document.getElementById("catSort").value = sortPreset; renderCatalogPage(); }
     }
 
+    function escHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function applyTheme(mode) {
+      const isLight = mode === "light";
+      document.body.classList.toggle("light", isLight);
+      const btn = document.getElementById("themeBtn");
+      if (btn) btn.innerText = isLight ? "🌙" : "☀️";
+      localStorage.setItem("filmora_theme", isLight ? "light" : "dark");
+      try {
+        if (tg.setHeaderColor) tg.setHeaderColor(isLight ? "#ffffff" : "#0c0d10");
+        if (tg.setBackgroundColor) tg.setBackgroundColor(isLight ? "#f3f4f6" : "#0c0d10");
+      } catch (e) {}
+    }
+
+    function toggleTheme() {
+      applyTheme(document.body.classList.contains("light") ? "dark" : "light");
+    }
+
+    function switchProfTab(tab) {
+      const isTop = tab === "top";
+      document.getElementById("ptab-info").classList.toggle("active", !isTop);
+      document.getElementById("ptab-top").classList.toggle("active", isTop);
+      document.getElementById("pview-info").style.display = isTop ? "none" : "block";
+      document.getElementById("pview-top").style.display = isTop ? "block" : "none";
+      if (isTop) loadLeaderboard();
+    }
+
+    function renderGamification() {
+      const xp = Number(USTATE.xp || 0);
+      const lvl = Number(USTATE.level || (Math.floor(xp / 100) + 1));
+      const inLvl = USTATE.xp_in_level != null ? Number(USTATE.xp_in_level) : (xp % 100);
+      const next = USTATE.xp_next != null ? Number(USTATE.xp_next) : (100 - inLvl);
+      const streak = Number(USTATE.streak || 0);
+      const isAdmin = !!USTATE.is_admin;
+      document.getElementById("profLevel").innerText = lvl;
+      document.getElementById("profStreak").innerText = streak;
+      document.getElementById("profXpBar").style.width = `${Math.min(100, Math.max(0, inLvl))}%`;
+      document.getElementById("profXpTxt").innerText = `${inLvl} / 100 XP (Jami: ${xp})`;
+      document.getElementById("profXpSub").innerText = `Keyingi darajaga ${next} XP`;
+      document.getElementById("profRank").innerText = isAdmin ? "Admin" : (USTATE.rank ? `#${USTATE.rank}` : "—");
+      document.getElementById("profAdminBadge").style.display = isAdmin ? "inline-block" : "none";
+    }
+
+    async function loadLeaderboard() {
+      const pod = document.getElementById("lbPodium");
+      const list = document.getElementById("lbList");
+      const note = document.getElementById("lbMyNote");
+      try {
+        const res = await fetch(`${SERVER_URL}/api/leaderboard?user_id=${USER_ID}`);
+        const data = await res.json();
+        if (!data.ok) return;
+        USTATE.rank = data.my_rank;
+        USTATE.is_admin = !!data.is_admin;
+        renderGamification();
+        if (data.is_admin) {
+          note.innerHTML = `<div class="lb-note">👑 Siz admin sifatida reytingda qatnashmaysiz</div>`;
+        } else if (data.my_rank) {
+          note.innerHTML = `<div class="lb-note">Sizning o‘rningiz: <b style="color:#f59e0b;">#${data.my_rank}</b> (${Number(USTATE.xp || 0)} XP)</div>`;
+        } else {
+          note.innerHTML = `<div class="lb-note">Hali reytingga kirmagansiz — kino ko‘rib yoki baholab ball yig‘ing!</div>`;
+        }
+        const top = data.top || [];
+        if (!top.length) {
+          pod.innerHTML = "";
+          list.innerHTML = `<div class="lb-note">Hali ball yig‘ganlar yo‘q. Birinchi bo‘ling! 🚀</div>`;
+          return;
+        }
+        const slot = (r, cls, medal) => r
+          ? `<div class="pod-card ${cls}"><div class="pod-medal">${medal}</div><div class="pod-name">${escHtml(r.name)}</div><div class="pod-xp">${r.xp} XP</div><div class="pod-lvl">${r.level}-daraja • 🔥${r.streak}</div></div>`
+          : `<div class="pod-card ${cls}" style="opacity:0.45;"><div class="pod-medal">${medal}</div><div class="pod-name">—</div><div class="pod-xp">0 XP</div><div class="pod-lvl">&nbsp;</div></div>`;
+        pod.innerHTML = slot(top[1], "p2", "🥈") + slot(top[0], "p1", "🥇") + slot(top[2], "p3", "🥉");
+        list.innerHTML = top.slice(3).map(r =>
+          `<div class="lb-row ${r.is_me ? 'me' : ''}"><div class="lb-rk">#${r.rank}</div><div class="lb-info"><div class="lb-name">${escHtml(r.name)}${r.is_me ? ' (Siz)' : ''}</div><div class="lb-meta">${r.level}-daraja • 🔥 ${r.streak} kun</div></div><div class="lb-pts">${r.xp} XP</div></div>`
+        ).join("");
+      } catch (e) {
+        list.innerHTML = `<div class="lb-note">Reytingni yuklab bo‘lmadi</div>`;
+      }
+    }
+
+    async function submitMovieReq() {
+      if (!USER_ID) { toast("Telegram orqali kiring"); return; }
+      const inp = document.getElementById("reqTitle");
+      const btn = document.getElementById("reqBtn");
+      const title = (inp.value || "").trim();
+      if (title.length < 2) { toast("Film nomini kiriting"); return; }
+      btn.disabled = true;
+      try {
+        const res = await fetch(`${SERVER_URL}/api/request_movie`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ user_id: USER_ID, title, name: USER_NAME })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          inp.value = "";
+          ["xp", "level", "xp_in_level", "xp_next", "streak", "is_admin"].forEach(k => { if (data[k] !== undefined) USTATE[k] = data[k]; });
+          localStorage.setItem("filmora_user", JSON.stringify(USTATE));
+          renderGamification();
+          toast(data.bonus > 0 ? `✅ So‘rov yuborildi! +${data.bonus} XP` : "✅ So‘rov adminga yuborildi!");
+        } else {
+          toast(data.detail || "Xatolik yuz berdi");
+        }
+      } catch (e) {
+        toast("Server bilan aloqa yo‘q");
+      }
+      btn.disabled = false;
+    }
+
+    async function refreshXP(showDiff) {
+      if (!USER_ID) return;
+      const oldXp = Number(USTATE.xp || 0);
+      try {
+        const res = await fetch(`${SERVER_URL}/api/state?user_id=${USER_ID}&name=${encodeURIComponent(USER_NAME)}`);
+        const data = await res.json();
+        if (data.user) {
+          USTATE = data.user;
+          localStorage.setItem("filmora_user", JSON.stringify(USTATE));
+          renderGamification();
+          const diff = Number(USTATE.xp || 0) - oldXp;
+          if (showDiff && diff > 0) toast(`🎉 +${diff} XP qo‘shildi!`);
+        }
+      } catch (e) {}
+    }
+
+    const _oldRenderProfile = renderProfilePage;
+    renderProfilePage = function() {
+      _oldRenderProfile();
+      renderGamification();
+    };
+
+    const _oldSwitchTab = switchTab;
+    switchTab = function(tab, sortPreset) {
+      _oldSwitchTab(tab, sortPreset);
+      if (tab === "profile") {
+        renderGamification();
+        loadLeaderboard();
+      }
+    };
+
+    const _oldRateItem = rateItem;
+    rateItem = async function(code, score) {
+      await _oldRateItem(code, score);
+      setTimeout(() => refreshXP(true), 1200);
+    };
+
+    const _oldWatchItem = watchItem;
+    watchItem = async function(code, ep) {
+      await _oldWatchItem(code, ep);
+      setTimeout(() => refreshXP(false), 400);
+    };
+
+    applyTheme(localStorage.getItem("filmora_theme") || "dark");
     init();
   </script>
 </body>
